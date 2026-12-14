@@ -1,0 +1,35 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 410" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Musical notes above a warmly lit cottage in a snowy forest">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#092f35"/><stop offset=".8" stop-color="#338677"/></linearGradient>
+<pattern id="snow" width="113" height="89" patternUnits="userSpaceOnUse" fill="#fffde0"><circle cx="23" cy="32" r="2"/><circle cx="76" cy="74" r="1.4"/><circle cx="98" cy="14" r="1"/><circle cx="46" cy="63" r="1"/></pattern>
+<path id="star" d="M0-14Q1-1 10 0 1 1 0 14-1 1-10 0-1-1 0-14" fill="#ffda82"/>
+<g id="pine">
+<path fill="currentColor" d="M0 0-32 68-18 63-49 115-30 109-66 166Q0 185 66 166L30 109 49 115 18 63 32 68Z"/>
+<path fill="#e2f3e7" d="M0 0-26 54-5 42 6 49 22 46ZM-22 70-42 102-9 86 6 92 31 82 0 85ZM-36 119-57 152-15 133 4 139 40 125 3 130-12 124Z"/>
+</g>
+<g id="note" fill="#ffda82"><ellipse rx="11" ry="8" transform="rotate(-20)"/><path d="M6 0v-48h5q1 9 13 13 7 6 3 17-1-11-16-13V0Z"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h540v410H0z"/>
+<circle cx="399" cy="105" r="49" fill="#ffdf97"/>
+<path fill="#35776c" d="M0 193 91 140 180 215 331 161 378 193 488 120 540 166V350H0Z"/>
+<path fill="#195952" d="M0 167Q84 175 238 260L540 165V350H0Z"/>
+<path fill="url(#snow)" d="M0 0h540v320H0z"/>
+<use href="#star" x="111" y="87"/><use href="#star" x="325" y="62"/><use href="#star" x="457" y="155"/><use href="#star" x="170" y="173"/>
+<use href="#note" transform="translate(162 125) rotate(-17) scale(.8)"/>
+<use href="#note" transform="translate(310 152) rotate(14) scale(.7)"/>
+<g fill="#ffda82" transform="translate(217 139) rotate(9)"><ellipse rx="14" ry="10"/><ellipse cx="47" cy="-16" rx="14" ry="10"/><path d="M8 0v-66l45-16v66h-6v-50L14-54V0Z"/></g>
+<g color="#10433e"><use href="#pine" x="25" y="123"/><use href="#pine" transform="translate(151 206) scale(.64)"/><use href="#pine" x="409" y="160"/></g>
+<path fill="#c6e6db" d="M0 287Q128 253 270 302T540 271V410H0Z"/>
+<path d="M327 215q-23-12 5-27t7-32" stroke="#deece0" opacity=".6" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path fill="#9c402a" d="M319 209h19v50h-19zM197 251h164v63H197z"/>
+<path fill="#cf5634" d="m197 254 57-56 57 56v60H197Z"/>
+<path fill="#702f26" d="m254 198 58 62h66l-55-62Z"/>
+<path d="m184 261 70-68h67l58 66h-65l-60-60" fill="#fff9db" stroke="#fff9eb" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="#542f27" d="M241 315v-43a13 13 0 0 1 26 0v43Z"/>
+<g fill="#ffda76"><circle cx="254" cy="237" r="10"/><path d="M208 268h21v23h-21zM279 268h21v23h-21zM327 274h21v21h-21z"/></g>
+<path stroke="#973e26" stroke-width="3" d="M218 268v24m71-24v24m48-18v22M207 280h94m26 5h22"/>
+<path fill="#f9faea" d="M0 342Q130 295 246 310T540 294V410H0Z"/>
+<path fill="#beded4" d="M250 310q103 17-2 37T140 410h138q-74-27 28-55t-47-45Z"/>
+<g color="#093932"><use href="#pine" transform="translate(88 138) scale(1.23)"/><use href="#pine" transform="translate(481 104) scale(1.5)"/><use href="#pine" transform="translate(393 230) scale(.72)"/></g>
+<path fill="#deefe5" d="M0 324Q96 315 202 410H0ZM540 339Q428 336 303 410H540Z"/>
+</svg>
