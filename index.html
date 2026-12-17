@@ -2,44 +2,127 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sibin Jacob | Personal Homepage</title>
-<meta name="description" content="I’m Sibin Jacob. I build simple websites that make everyday tasks easier. Explore my work, including Christmas Carol Lyrics.">
-<link rel="canonical" href="https://sibin-jacob.github.io/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sibin Jacob — Site Reliability Engineer (SRE)</title>
+<meta name="description" content="I’m Sibin Jacob, a self-taught site reliability engineer who enjoys troubleshooting and vibe coding. Explore my personal projects or get in touch.">
+<link rel="canonical" href="https://sibinjacob-dev.github.io/">
 <link rel="stylesheet" href="styles.css">
+<script defer src="motion.js"></script>
 </head>
 <body>
-<div class="wrap">
 <header>
-<a class="brand" href="/"><span class="mark" aria-hidden="true">SJ</span>Sibin Jacob</a>
-<a class="github" href="https://github.com/sibin-jacob">
-<svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.4c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.2-3.2c-.1-.3-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 2.9.2 3.2a4.7 4.7 0 0 1 1.2 3.2c0 4.7-2.8 5.7-5.5 6 .5.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
-GitHub <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path id="arrow" d="M4 16 16 4M4 4h12v12" stroke="currentColor" stroke-width="2" fill="none"/></svg>
-</a>
+<a class="logo" href="#" aria-label="Sibin Jacob home">SJ<span>.</span></a>
+<nav><a href="#stack">Skills</a><a href="#work">Projects</a><a class="pill" href="#contact">Get in touch ↘</a></nav>
 </header>
 <main>
-<div class="intro">
-<div><h1>Hi, I’m Sibin<span>.</span></h1><p>I build simple websites to make everyday tasks easier.</p></div>
-<svg class="plane" viewBox="0 0 350 150" aria-hidden="true" fill="none" stroke="#16664f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-<path stroke-dasharray="7 8" d="M8 96C56 168 173 93 133 68S78 182 243 73"/>
-<path fill="#a5dfbb" d="m215 46 119-32-60 92-18-41Z"/>
-<path fill="#fffef9" d="m256 65 78-51-89 43-2 34Z"/>
-<path fill="#16664f" d="m243 91 13-26 6 14Z"/>
-<path stroke="#dc9239" d="M185 24v20m-10-10h20m111 65v14m-7-7h14"/>
+<section class="hero">
+<div class="bio">
+<div class="label"><i></i> Site Reliability Engineer</div>
+<h1>Sibin<br>Jacob<span>.</span></h1>
+<p>I’m a self-taught SRE, a problem solver, and the friend you can ask about tech. I enjoy figuring out what went wrong and explaining it in plain language. I also use vibe coding to build websites that make everyday tasks easier.</p>
+<div class="actions"><a class="pill" href="mailto:sibinjacob168@gmail.com">Email me ↗</a>
+<a class="pill chat" href="https://wa.me/918075391103"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path stroke="currentColor" stroke-width="1.8" d="M3.6 17.2a10 10 0 1 1 3.5 3.5L2 22z"/><path fill="currentColor" d="M8 6.6c-.5 0-1.6 1.2-1.6 2.7 0 2.6 4.2 7.9 8.5 8.1 1.4 0 2.8-1 2.8-2.5 0-.4-2.8-1.7-3.1-1.6l-1.3 1.5a9 9 0 0 1-4-3.6l1.2-1.5-1.3-3.1z"/></svg>WhatsApp</a>
+<a href="#work">View projects ↓</a></div>
+</div>
+<div class="art" aria-hidden="true"><canvas></canvas></div>
+<button id="motion" hidden>Ⅱ Pause motion</button>
+</section>
+<section id="stack">
+<h2>Skills &amp; experience<span>.</span></h2>
+<div class="experience">
+  <div class="years">
+    <svg viewBox="0 0 300 300" fill="none" aria-hidden="true">
+      <circle cx="150" cy="150" r="141" stroke="#8693bc" stroke-dasharray="1 6" stroke-width="5"/>
+      <circle cx="150" cy="150" r="126" stroke="#515d82"/>
+      <ellipse cx="150" cy="150" rx="146" ry="113" transform="rotate(-42 150 150)" stroke="#7784af"/>
+      <circle cx="150" cy="24" r="6" fill="#b1c4ff" stroke="#354369" stroke-width="5"/>
+      <circle cx="150" cy="276" r="4" fill="#95e2c2"/>
+    </svg>
+    <strong>8<span>+</span></strong> years of overall<br>experience
+  </div>
+  <div class="clouds">
+    <h3>Site reliability engineering</h3>
+    <p>Most of my work focuses on keeping services reliable. When something goes wrong, I troubleshoot the issue, trace its cause and work on a fix.</p>
+    <h3 class="platforms">Cloud platforms</h3>
+    <div class="provider">
+      <svg width="48" height="40" viewBox="0 0 48 40" fill="none" stroke-width="8" aria-hidden="true">
+        <path d="M11 18A14 14 0 0 1 34 9" stroke="#ea4335"/>
+        <path d="M32 7.5Q38 12 38 19M24 34H34A10 10 0 1 0 34 14" stroke="#4285f4"/>
+        <path d="M24 34H14Q10 34 7 31" stroke="#34a853"/>
+        <path d="M7 31A10 10 0 0 1 21 17" stroke="#fbbc04"/>
+      </svg>
+      <h4>Google Cloud (GCP)</h4><small>Current SRE work and personal projects</small>
+    </div>
+    <div class="provider">
+      <svg width="52" height="34" viewBox="0 0 52 34" aria-hidden="true">
+        <text x="3" y="21" font-size="26" font-weight="500" fill="#232f3e">aws</text>
+        <path d="M3 24Q23 37 46 25M40 24L48 23 46 30" fill="none" stroke="#ed9000" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <h4>Amazon Web Services</h4><small>Hands-on experience</small>
+    </div>
+    <div class="provider">
+      <svg width="54" height="34" viewBox="0 0 54 34" aria-hidden="true">
+        <pattern id="stripes" width="1" height="3" patternUnits="userSpaceOnUse"><rect width="1" height="2" fill="#1455b8"/></pattern>
+        <text x="1" y="27" textLength="52" lengthAdjust="spacingAndGlyphs" font-family="Georgia,serif" font-size="29" font-weight="900" fill="url(#stripes)">IBM</text>
+      </svg>
+      <h4>IBM Cloud</h4><small>Hands-on experience</small>
+    </div>
+  </div>
+</div>
+<h3 class="tools-title">Tools I’m familiar with</h3>
+<ul class="tools">
+  <li><img src="icons/jenkins.svg" alt="Jenkins"></li>
+  <li><img src="icons/datadog.svg" alt="Datadog"></li>
+  <li><img src="icons/googlecloud.svg" alt="Google Cloud (GCP)"></li>
+  <li><img src="icons/amazonwebservices.svg" alt="AWS"></li>
+  <li><img src="icons/githubactions.svg" alt="GitHub Actions"></li>
+  <li><img src="icons/astronomer.svg" alt="Astronomer"></li>
+  <li><img src="icons/apacheairflow.svg" alt="Apache Airflow"></li>
+  <li><img src="icons/terraform.svg" alt="Terraform"></li>
+</ul>
+<aside class="career-note">
+  <span aria-hidden="true">&#128521;</span>
+  <p>I gave my résumé the day off. If you’re curious about my work history, it’s still on <a href="https://www.linkedin.com/in/sibinjacob/">LinkedIn &#8599;</a></p>
+</aside>
+</section>
+<section id="work">
+<h2>Personal projects<span>.</span></h2>
+<p>Outside my SRE work, I build websites for people who come to me with a specific need. When I have time, I also turn my own ideas into working websites.</p>
+<a class="project" href="https://kanthalloortouristguide.com/"><b>01</b><div>Kanthalloor Tourism<small>Find local stays, tour packages and jeep safaris.</small></div>↗</a>
+<a class="project" href="https://sibinjacob-dev.github.io/mountxacademy/"><b>02</b><div>MountX Academy<small>Explore training in Excel and data analytics.</small></div>↗</a>
+<a class="project" href="https://sibinjacob-dev.github.io/carolroundslyrics/"><b>03</b><div>Christmas Carol Lyrics<small>Sing along from your phone during church carol rounds.</small></div>↗</a>
+<a class="project" href="https://paattu-pusthakam-82ce7.web.app/"><b>04</b><div>Paattu Pusthakam<small>Read Christian devotional lyrics in Malayalam or Manglish, even offline.</small></div>↗</a>
+<a class="project" href="https://kottayamshoppingcircle.com/"><b>05</b><div>Shopping Circle Kottayam<small>Find local offers and coupons in Kottayam.</small></div>↗</a>
+</section>
+<section id="contact">
+<svg class="flight" viewBox="0 0 340 240" fill="none" aria-hidden="true">
+  <path d="M6 220C123 227 183 113 120 121S103 244 234 100" stroke="#ffffffaa" stroke-width="2" stroke-dasharray="6 7"/>
+  <g class="plane">
+    <path fill="white" d="M159 62 318 16 239 148 215 90Z"/>
+    <path fill="#b2baff" d="M215 90 318 16 201 81 197 129Z"/>
+    <path fill="#818cff" d="M197 129 215 90 224 111Z"/>
+  </g>
+  <path fill="#ddff82" d="M127 29l4 15 15 4-15 4-4 15-4-15-15-4 15-4zm147 122 3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
 </svg>
+<h2>Get in touch<span>.</span></h2>
+<p>Have a question or a website idea? Drop me a line.</p>
+<div class="email-row">
+<a href="mailto:sibinjacob168@gmail.com">sibinjacob168@gmail.com</a>
+<button hidden id="copy" aria-live="polite">Copy email</button>
 </div>
-<h2 class="section-title">My websites</h2>
-<article class="card">
-<img class="scene" src="winter.svg" alt="Musical notes above a warmly lit cottage in a snowy forest" />
-<div class="details">
-<span class="tag"><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6 4 18 1v13a3 3 0 1 1-2-2.83V6L8 8v8a3 3 0 1 1-2-2.83Z"/></svg>Music</span>
-<h3>Christmas Carol Lyrics</h3>
-<p>I built this site so everyone can pull up carol lyrics on their phones and sing together without passing around song sheets.</p>
-<a class="button" href="/carolroundslyrics/">Browse lyrics <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><use href="#arrow"/></svg></a>
-</div>
-</article>
+<nav class="socials" aria-label="Social profiles">
+<a class="whatsapp" href="https://wa.me/918075391103">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path stroke="currentColor" stroke-width="1.8" d="M3.6 17.2a10 10 0 1 1 3.5 3.5L2 22z"/><path fill="currentColor" d="M8 6.6c-.5 0-1.6 1.2-1.6 2.7 0 2.6 4.2 7.9 8.5 8.1 1.4 0 2.8-1 2.8-2.5 0-.4-2.8-1.7-3.1-1.6l-1.3 1.5a9 9 0 0 1-4-3.6l1.2-1.5-1.3-3.1z"/></svg>
+WhatsApp</a>
+<a class="instagram" href="https://www.instagram.com/sibinjacob_/">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r=".6"/></svg>Instagram</a>
+<a class="facebook" href="https://www.facebook.com/sibinthannickal">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.7 9.85V15H8v-3h2.3V9.8c0-2.7 1.6-4.2 4-4.2l2.4.2v2.7h-1.5c-1.3 0-1.7.8-1.7 1.7V12h3l-.5 3h-2.5v6.9A10 10 0 0 0 22 12"/></svg>Facebook</a>
+<a class="linkedin" href="https://www.linkedin.com/in/sibinjacob/">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="5" cy="5" r="2.2"/><path d="M3 9h4v12H3zm6 0h4v1.7C15 7.6 21 8 21 14v7h-4v-6c0-4-4-4-4 0v6H9z"/></svg>LinkedIn</a>
+</nav>
+</section>
 </main>
-<footer>© 2026 Sibin Jacob</footer>
-</div>
+<footer>© 2026 Sibin Jacob<a href="#">Back to top ↑</a></footer>
 </body>
 </html>
