@@ -113,3 +113,20 @@ window.addEventListener('resize', draw);
 reduced.onchange = () => setMotion(!reduced.matches);
 draw();
 setMotion(!reduced.matches);
+
+// Animate once on entry. Content stays visible without JavaScript.
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    let delay = 0;
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      observer.unobserve(target);
+      if (frame === null || reduced.matches) continue;
+      target.style.setProperty('--delay', delay + 'ms');
+      target.classList.add('arrived');
+      delay = Math.min(delay + 55, 330);
+    }
+  });
+  document.querySelectorAll('.provider, .tools li, .career-note, .project, .socials a')
+    .forEach(item => observer.observe(item));
+}

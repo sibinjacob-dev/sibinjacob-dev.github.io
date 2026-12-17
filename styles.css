@@ -69,7 +69,16 @@ button:hover{border-color:var(--blue)}
 .career-note a{color:#095da7;font-weight:600;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
 .career-note a:hover{color:#083e73}
 @media(max-width:620px){.tools{grid-template-columns:repeat(4,1fr)}}
-.paused .plane,.paused .years svg{animation-play-state:paused}
+.sre-title{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
+.sre-title svg{width:100px;stroke:#465dc1}
+.signal-sweep{stroke-dasharray:28 100;animation:sweep 3.6s ease-in-out infinite}
+@keyframes sweep{from{stroke-dashoffset:28}75%,to{stroke-dashoffset:-100}}
+.arrived{animation:rise .55s cubic-bezier(.2,.7,.3,1) var(--delay,0ms) backwards}
+.tools .arrived{animation-name:pop}
+@keyframes rise{from{opacity:.15;translate:0 16px}}
+@keyframes pop{from{opacity:.2;scale:.75}70%{scale:1.06}}
+.paused *{animation-play-state:paused!important}
+.paused .arrived,.arrived:focus-within{animation:none!important}
 h2{font-size:clamp(46px,6vw,90px);margin-bottom:32px}
 .project{border-top:var(--line);padding:32px 0;gap:5%;font-size:clamp(24px,3vw,46px);letter-spacing:-.055em}
 .project div{flex:1}
