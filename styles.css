@@ -137,3 +137,5 @@ h1{font-size:min(26vw,140px)}
 :root{scroll-behavior:auto}
 *{animation:none!important;transition:none!important}
 }
+#reveal{color:white;font:600 clamp(18px,2vw,26px) Arial;border:0;border-radius:0;border-bottom:1px solid #ffffff88;padding:6px 0}
+#reveal:hover{color:#b2baff}

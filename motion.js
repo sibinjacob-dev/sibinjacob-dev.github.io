@@ -1,11 +1,41 @@
-﻿const copy = document.querySelector('#copy');
-const email = document.querySelector('#contact a[href^="mailto:"]').textContent;
+// Obfuscation for simple scrapers. These public destinations are reversible.
+const destinations = {
+  "email": "bWFpbHRvOnNpYmluamFjb2IxNjhAZ21haWwuY29t",
+  "whatsapp": "aHR0cHM6Ly93YS5tZS85MTgwNzUzOTExMDM=",
+  "linkedin": "aHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL3NpYmluamFjb2Iv",
+  "instagram": "aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9zaWJpbmphY29iXy8=",
+  "facebook": "aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3NpYmludGhhbm5pY2thbA=="
+};
+
+for (const link of document.querySelectorAll('[data-contact]')) {
+  const activate = event => {
+    if (event.type === 'auxclick' && event.button !== 1) return;
+    link.href = atob(destinations[link.dataset.contact]);
+    setTimeout(() => { link.href = '#contact'; }, 0);
+  };
+  link.addEventListener('click', activate);
+  link.addEventListener('auxclick', activate);
+}
+
+const copy = document.querySelector('#copy');
+const reveal = document.querySelector('#reveal');
+const address = document.querySelector('#address');
+const getEmail = () => atob(destinations.email).slice('mailto:'.length);
+function showAddress() {
+  address.textContent = getEmail();
+  address.hidden = false;
+  reveal.hidden = true;
+  address.focus();
+}
+reveal.hidden = false;
+reveal.onclick = showAddress;
 copy.hidden = !navigator.clipboard;
 copy.onclick = async () => {
   try {
-    await navigator.clipboard.writeText(email);
+    await navigator.clipboard.writeText(getEmail());
     copy.textContent = 'Copied!';
   } catch {
+    showAddress();
     copy.textContent = 'Select the address to copy';
   }
   setTimeout(() => copy.textContent = 'Copy email', 2400);
